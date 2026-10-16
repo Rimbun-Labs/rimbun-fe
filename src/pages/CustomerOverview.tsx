@@ -4,7 +4,7 @@ import { useSyncCustomerFromRoute } from "@/hooks/useSyncCustomerFromRoute";
 import { useSelectedCustomer } from "@/contexts/SelectedCustomerContext";
 import { useFiDecisionInsights } from "@/hooks/useFiDecisionInsights";
 import { useBusinessDecision } from "@/hooks/useBusinessDecision";
-import { BusinessLeadView } from "@/components/app/BusinessLeadView";
+import { BusinessLeadView } from "@/components/dashboard/BusinessLeadView";
 import { PageContainer, PageHeader } from "@/components/layout";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
